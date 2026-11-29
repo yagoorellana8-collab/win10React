@@ -307,6 +307,13 @@ const apps = [
     type: "app",
     action: "DISCORD",
   },
+    {
+    name: "EspacioAPK",
+    icon: "store",
+    type: "app",
+    action: "EXTERNAL",
+    payload: "https://espacioapk.com",
+  },
 ];
 
 for (let i = 0; i < installed.length; i++) {
