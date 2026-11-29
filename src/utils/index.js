@@ -16,7 +16,8 @@ var { taskbar, desktop, pinned, recent } = {
             "Browser",
             "Github",
             "Jitsi Meet",
-            "MDown Editor"
+            "MDown Editor",
+    "EspacioAPK",
         ],
     pinned: (localStorage.getItem("pinned") &&
         JSON.parse(localStorage.getItem("pinned"))) || [
@@ -37,6 +38,9 @@ var { taskbar, desktop, pinned, recent } = {
             "Github",
             "Discord",
             "Camera",
+            "Blue",
+    "EspacioAPK",
+    "Unescape",
         ],
     recent: (localStorage.getItem("recent") &&
         JSON.parse(localStorage.getItem("recent"))) || [
